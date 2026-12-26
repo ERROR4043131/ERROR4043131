@@ -40,19 +40,19 @@
   <circle cx="23" cy="20" r="6" fill="#ff5f57"/>
   <circle cx="44" cy="20" r="6" fill="#febc2e"/>
   <circle cx="65" cy="20" r="6" fill="#28c840"/>
-  <text class="bartext" x="480" y="24" text-anchor="middle">killerx@github: ~/profile — terminal</text>
+  <text class="bartext" x="480" y="24" text-anchor="middle">killerx@github terminal</text>
 
   <text class="line" x="26" y="78" style="animation-delay:.25s"><tspan class="muted">[  boot  ] </tspan><tspan class="white">Initializing KillerX developer profile...</tspan></text>
   <text class="line" x="26" y="106" style="animation-delay:.55s"><tspan class="muted">[  core  ] </tspan><tspan class="green">Identity loaded: </tspan><tspan class="cyan">KillerX</tspan></text>
   <text class="line" x="26" y="134" style="animation-delay:.85s"><tspan class="muted">[  load  ] </tspan><tspan class="white">Starting development environment</tspan></text>
-  <text class="line" x="26" y="162" style="animation-delay:1.10s"><tspan class="green">  [ OK ] </tspan><tspan class="white">Python toolchain</tspan></text>
+  <text class="line" x="26" y="162" style="animation-delay:1.10s"><tspan class="green">  [ OK ] </tspan><tspan class="white">Python</tspan></text>
   <text class="line" x="26" y="190" style="animation-delay:1.30s"><tspan class="green">  [ OK ] </tspan><tspan class="white">Kotlin / Android environment</tspan></text>
   <text class="line" x="26" y="218" style="animation-delay:1.50s"><tspan class="green">  [ OK ] </tspan><tspan class="white">Lua &amp; Pawn development tools</tspan></text>
   <text class="line" x="26" y="246" style="animation-delay:1.70s"><tspan class="green">  [ OK ] </tspan><tspan class="white">Git / GitHub connection</tspan></text>
   <text class="line" x="26" y="288" style="animation-delay:2.05s"><tspan class="muted">[ projects ] </tspan><tspan class="white">Loading workspace...</tspan></text>
-  <text class="line" x="26" y="316" style="animation-delay:2.35s"><tspan class="cyan">  &gt; CyberIDE</tspan><tspan class="muted"> — Android coding environment</tspan></text>
-  <text class="line" x="26" y="344" style="animation-delay:2.60s"><tspan class="cyan">  &gt; NEXORA App Inspector</tspan><tspan class="muted"> — APK analysis tools</tspan></text>
-  <text class="line" x="26" y="372" style="animation-delay:2.85s"><tspan class="cyan">  &gt; RakSAMP Python Edition</tspan><tspan class="muted"> — SA-MP utilities</tspan></text>
+  <text class="line" x="26" y="316" style="animation-delay:2.35s"><tspan class="cyan">  &gt; VR7 APP exe and apk</tspan><tspan class="muted"> — Android coding environment</tspan></text>
+  <text class="line" x="26" y="344" style="animation-delay:2.60s"><tspan class="cyan">  &gt; Creator of App Inspector</tspan><tspan class="muted"> — APK analysis tools to open source</tspan></text>
+  <text class="line" x="26" y="372" style="animation-delay:2.85s"><tspan class="cyan">  &gt; RakSAMP Edition and grabbers/tspan><tspan class="muted"> — SA-MP utilities and graber lua</tspan></text>
   <text class="line" x="26" y="414" style="animation-delay:3.20s"><tspan class="muted">[ status ] </tspan><tspan class="green">All systems operational</tspan></text>
   <text class="line" x="26" y="442" style="animation-delay:3.45s"><tspan class="muted">[ profile ] </tspan><tspan class="white">Rendering developer identity...</tspan></text>
 
@@ -66,13 +66,13 @@
       <path d="M-61 0 H61" stroke="#45f3ff" stroke-width="2" opacity=".35"/>
     </g>
     <rect x="61" y="501" width="168" height="240" rx="8" fill="none" stroke="#45f3ff" stroke-width="1.5" opacity=".8"/>
-    <text x="145" y="780" text-anchor="middle" class="sub" style="letter-spacing:4px">KILLERX // MARK</text>
+    <text x="145" y="780" text-anchor="middle" class="sub" style="letter-spacing:4px">KILLERX // Reverser engineers </text>
   </g>
 
   <g opacity="0" style="animation:show .01s forwards;animation-delay:4.9s">
     <text class="brand" x="300" y="550">KILLERX</text>
     <rect x="300" y="566" width="390" height="2" fill="url(#accent)"/>
-    <text class="sub" x="302" y="600">DEVELOPER  /  BUILDER  /  PROBLEM SOLVER</text>
+    <text class="sub" x="302" y="600">DEVELOPER / BUILDER</text>
     <text class="line white" x="302" y="642" style="animation-delay:5.15s;opacity:1">Turning ideas into working software.</text>
     <text class="line muted" x="302" y="674" style="animation-delay:5.4s;opacity:1">Python • Kotlin • Lua • Pawn</text>
     <text class="line muted" x="302" y="706" style="animation-delay:5.65s;opacity:1">Android • Automation • Reverse Engineering</text>
