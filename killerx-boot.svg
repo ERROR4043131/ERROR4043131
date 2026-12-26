@@ -52,7 +52,7 @@
   <text class="line" x="26" y="288" style="animation-delay:2.05s"><tspan class="muted">[ projects ] </tspan><tspan class="white">Loading workspace...</tspan></text>
   <text class="line" x="26" y="316" style="animation-delay:2.35s"><tspan class="cyan">  &gt; VR7 APP exe and apk</tspan><tspan class="muted"> — Android coding environment</tspan></text>
   <text class="line" x="26" y="344" style="animation-delay:2.60s"><tspan class="cyan">  &gt; Creator of App Inspector</tspan><tspan class="muted"> — APK analysis tools to open source</tspan></text>
-  <text class="line" x="26" y="372" style="animation-delay:2.85s"><tspan class="cyan">  &gt; RakSAMP Edition and grabbers/tspan><tspan class="muted"> — SA-MP utilities and graber lua</tspan></text>
+  <text class="line" x="26" y="372" style="animation-delay:2.85s"><tspan class="cyan">  &gt; RakSAMP Edition and grabbers</tspan><tspan class="muted"> — SA-MP utilities and graber lua</tspan></text>
   <text class="line" x="26" y="414" style="animation-delay:3.20s"><tspan class="muted">[ status ] </tspan><tspan class="green">All systems operational</tspan></text>
   <text class="line" x="26" y="442" style="animation-delay:3.45s"><tspan class="muted">[ profile ] </tspan><tspan class="white">Rendering developer identity...</tspan></text>
 
